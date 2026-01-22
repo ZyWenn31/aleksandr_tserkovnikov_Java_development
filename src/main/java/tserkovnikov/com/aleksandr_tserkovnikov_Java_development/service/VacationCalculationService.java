@@ -20,9 +20,10 @@ public class VacationCalculationService {
 
     public VacationResponse calculate(VacationRequest vacationRequest) {
         long vacationDays;
-        double averageDaySalary = vacationRequest.getAverageSalary().doubleValue() / 29.3;
 
         searchExceptionInVacationRequest(vacationRequest);
+
+        double averageDaySalary = vacationRequest.getAverageSalary().doubleValue() / 29.3;
 
 
         if (vacationRequest.getVacationDays() == null){
